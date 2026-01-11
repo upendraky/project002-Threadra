@@ -1,3 +1,16 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Build
+/build
+/.gradle
+
+# Local config
+local.properties
+
+# OS files
+.DS_Store
 *.iml
 .gradle
 /local.properties
